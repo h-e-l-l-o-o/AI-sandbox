@@ -1,0 +1,7 @@
+add regex for handling special acses
+
+add special charcters lik end of line or prompt user propt start and end system prpmt start and end and AI prompt start and end 
+
+store merges and vocab when done training
+
+add bytes fall back so data doesnt get wasted 
